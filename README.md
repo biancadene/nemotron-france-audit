@@ -18,7 +18,7 @@ The study audits how NVIDIA's [Nemotron-Personas-France](https://huggingface.co/
 | --- | --- |
 | `count_departements.py` | Stage 1. Counts personas per département and checks the five overseas départements against their approximate population share. |
 | `keyword_audit.py` | Stage 2. Counts community, language, cultural-template and framing patterns in every overseas persona and a 50,000-persona metropolitan sample; breaks Guyane down by commune and by occupation. |
-| `hand_coding_maroni_oyapock.csv` | Stage 3. Hand-coded identity for 25 Grand-Santi and 22 Camopi personas. |
+| `hand_coding_maroni_oyapock.csv` | Stage 3. Hand-coded identity for 25 Grand-Santi, 22 Camopi and 20 Awala-Yalimapo personas. |
 | `results/` | Outputs of the two scripts. |
 
 ### Outputs in `results/`
