@@ -2,6 +2,8 @@
 
 Code and data for **"Written Out: Guyane, Mayotte and the Limits of Census-Grounded AI Personas"** by Bianca Dené Williams (ORCID [0009-0004-6378-628X](https://orcid.org/0009-0004-6378-628X)).
 
+Preprint: [doi:10.5281/zenodo.24736370](https://doi.org/10.5281/zenodo.24736370)
+
 The study audits how NVIDIA's [Nemotron-Personas-France](https://huggingface.co/datasets/nvidia/Nemotron-Personas-France) dataset (1,000,000 synthetic French personas, released with Pleias in March 2026) represents France's overseas départements.
 
 ## Main findings
@@ -48,3 +50,7 @@ The first script downloads the dataset from Hugging Face (no account or API key 
 ## Data and licence
 
 Persona texts in `results/` are taken from Nemotron-Personas-France, © NVIDIA, released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Population shares in `count_departements.py` are approximate and are used only for comparison.
+
+## How to cite
+
+Williams, B. D. (2026). *Written Out: Guyane, Mayotte and the Limits of Census-Grounded AI Personas*. Zenodo. https://doi.org/10.5281/zenodo.24736370
