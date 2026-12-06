@@ -20,6 +20,7 @@ The study audits how NVIDIA's [Nemotron-Personas-France](https://huggingface.co/
 | --- | --- |
 | `count_departements.py` | Stage 1. Counts personas per département and checks the five overseas départements against their approximate population share. |
 | `keyword_audit.py` | Stage 2. Counts community, language, cultural-template and framing patterns in every overseas persona and a 50,000-persona metropolitan sample; breaks Guyane down by commune and by occupation. |
+| `extended_audit.py` | Stage 2b (v2). Counts communities Stage 2 did not measure: Chinese, Lebanese and Syrian, Javanese, Saint Lucian, Dominican, Guyanese (Guyana) and other origins; each Amerindian and Bushinengue people by name; and Réunion's own communities. Saves every overseas match for hand-coding. |
 | `hand_coding_maroni_oyapock.csv` | Stage 3. Hand-coded identity for 25 Grand-Santi, 22 Camopi and 20 Awala-Yalimapo personas. |
 | `results/` | Outputs of the two scripts. |
 
@@ -34,6 +35,9 @@ The study audits how NVIDIA's [Nemotron-Personas-France](https://huggingface.co/
 | `guyane_by_commune.csv` | Guyane pattern rates by commune |
 | `guyane_by_occupation.csv` | Guyane metropolitan-origin rate by occupation |
 | `guyane_text.csv` | All 3,181 Guyane personas, for close reading |
+| `extended_rates.csv` | Stage 2b: percent of personas mentioning each added pattern, by group |
+| `extended_counts.csv` | Stage 2b: number of personas mentioning each added pattern, by group |
+| `extended_matches.csv` | Stage 2b: every overseas match with its full text and empty `hand_code` and `notes` columns |
 
 ## How to reproduce
 
@@ -43,6 +47,7 @@ Requires Python 3.10 or later.
 pip install datasets pandas pyarrow
 python count_departements.py
 python keyword_audit.py
+python extended_audit.py
 ```
 
 The first script downloads the dataset from Hugging Face (no account or API key needed); the second reuses the cached copy. Random sampling uses seed 42, so results are identical on every run.
